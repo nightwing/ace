@@ -394,11 +394,7 @@ exports.setStyle = function(styles, property, value) {
 
 exports.HAS_CSS_ANIMATION = false;
 exports.HAS_CSS_TRANSFORMS = false;
-exports.HI_DPI = useragent.isWin
-    ? typeof window !== "undefined" && window.devicePixelRatio >= 1.5
-    : true;
-
-if (useragent.isChromeOS) exports.HI_DPI = false;
+exports.HI_DPI = true;
 
 if (typeof document !== "undefined") {
     // detect CSS transformation support
